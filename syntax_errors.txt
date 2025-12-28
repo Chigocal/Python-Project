@@ -1,0 +1,33 @@
+Found errors in the following files:
+File: .\day_24\__MACOSX\Mail Merge Project Start\._main.py
+Error: SyntaxError: source code string cannot contain null bytes
+
+----------------------------------------
+File: .\day_36\__MACOSX\stock-news-extrahard-start\._main.py
+Error: SyntaxError: source code string cannot contain null bytes
+
+----------------------------------------
+File: .\day_39&40\__MACOSX\flight-deals-start\._data_manager.py
+Error: SyntaxError: source code string cannot contain null bytes
+
+----------------------------------------
+File: .\day_39&40\__MACOSX\flight-deals-start\._flight_data.py
+Error: SyntaxError: source code string cannot contain null bytes
+
+----------------------------------------
+File: .\day_39&40\__MACOSX\flight-deals-start\._flight_search.py
+Error: SyntaxError: source code string cannot contain null bytes
+
+----------------------------------------
+File: .\day_39&40\__MACOSX\flight-deals-start\._main.py
+Error: SyntaxError: source code string cannot contain null bytes
+
+----------------------------------------
+File: .\day_39&40\__MACOSX\flight-deals-start\._notification_manager.py
+Error: SyntaxError: source code string cannot contain null bytes
+
+----------------------------------------
+File: .\day_45\__MACOSX\bs4-start\._main.py
+Error: SyntaxError: source code string cannot contain null bytes
+
+----------------------------------------
