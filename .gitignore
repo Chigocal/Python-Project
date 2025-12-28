@@ -115,6 +115,7 @@ Desktop.ini
 *.sqlite3
 
 # Environment variables file
+.env
 
 
 # Distribution artifacts
